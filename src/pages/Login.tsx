@@ -7,8 +7,8 @@ export default function Login() {
   const { login } = useAuth();
   const nav = useNavigate();
 
-  const [email, setEmail] = useState("cashier@pos.com");
-  const [password, setPassword] = useState("cashier123");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [show, setShow] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -115,8 +115,8 @@ export default function Login() {
                   type="button"
                   className="rounded-2xl border border-white/10 bg-white/5 py-2.5 text-sm hover:bg-white/10"
                   onClick={() => {
-                    setEmail("cashier@pos.com");
-                    setPassword("cashier123");
+                    setEmail("");
+                    setPassword("");
                     setError(null);
                   }}
                 >
@@ -126,8 +126,8 @@ export default function Login() {
                   type="button"
                   className="rounded-2xl border border-white/10 bg-white/5 py-2.5 text-sm hover:bg-white/10"
                   onClick={() => {
-                    setEmail("admin@pos.com");
-                    setPassword("admin123");
+                    setEmail("");
+                    setPassword("");
                     setError(null);
                   }}
                 >
