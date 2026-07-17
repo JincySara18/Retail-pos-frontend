@@ -1,0 +1,8 @@
+What done so far
+* Login Admin and Cashier
+* Making Sale with Cashier 
+* Printing Receipt
+* Login as Admin
+* Viewing the Sales Report
+
+Created and tested the features till Report viewing in admin page
